@@ -1,0 +1,32 @@
+1.Backend Commands
+cd backend
+venv\Scripts\activate
+python -m uvicorn main:app --reload
+
+2.Frontend Commands
+cd frontend
+npm install
+npm start
+
+3.Swagger Test JSON
+{
+  "nodes": [
+    { "id": "1" },
+    { "id": "2" }
+  ],
+  "edges": [
+    { "source": "1", "target": "2" }
+  ]
+}
+
+4.Show cycle detection 
+{
+  "nodes": [
+    { "id": "1" },
+    { "id": "2" }
+  ],
+  "edges": [
+    { "source": "1", "target": "2" },
+    { "source": "2", "target": "1" }
+  ]
+}
